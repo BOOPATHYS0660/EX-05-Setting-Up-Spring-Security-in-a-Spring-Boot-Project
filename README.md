@@ -1,4 +1,6 @@
 # EXP05-Setting-Up-Spring-Security-in-a-Spring-Boot-Project
+## NAME : MOULISHWAR G
+## REGISTER NO : 2305001020
 ## AIM:
 To write a program for setting up Spring Security in a Spring Boot project to secure endpoints with basic authentication and role-based access control.
 
@@ -74,3 +76,14 @@ public class HelloController {
         return "This is a secured endpoint. You are authenticated!";
     }
 }
+
+### OUTPUT :
+
+<img width="783" height="515" alt="image" src="https://github.com/user-attachments/assets/d2de9c1c-7546-47a5-a79b-f89041716de8" />
+
+<img width="785" height="512" alt="image" src="https://github.com/user-attachments/assets/4232f9c2-0865-449b-9e5d-b85278ef0722" />
+
+
+### RESULT :
+
+Thus the program is completed successfully
