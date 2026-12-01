@@ -1,6 +1,4 @@
 # EXP05-Setting-Up-Spring-Security-in-a-Spring-Boot-Project
-## NAME : MOULISHWAR G
-## REGISTER NO : 2305001020
 ## AIM:
 To write a program for setting up Spring Security in a Spring Boot project to secure endpoints with basic authentication and role-based access control.
 
